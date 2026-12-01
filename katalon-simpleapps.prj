@@ -6,11 +6,12 @@
    <UUID>5cf27328-3312-443a-adc2-e7ba1f1caff4</UUID>
    <createdEdition>FREE</createdEdition>
    <createdVersion>10.2.1</createdVersion>
-   <freeLicense>false</freeLicense>
+   <freeLicense>true</freeLicense>
    <migratedVersion>5.9.0</migratedVersion>
    <modifiedEdition>FREE</modifiedEdition>
    <modifiedVersion>10.2.1</modifiedVersion>
    <pageLoadTimeout>0</pageLoadTimeout>
+   <projectFileLocation>D:\Programming\Katalon\katalon-simpleapps\katalon-simpleapps.prj</projectFileLocation>
    <sourceContent>
       <sourceFolderList>
          <sourceFolderConfiguration>

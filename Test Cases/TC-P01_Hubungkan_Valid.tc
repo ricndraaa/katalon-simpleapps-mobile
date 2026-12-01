@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>TC-P01_Hubungkan_Valid</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>c70d6a87-bc4e-420f-b8c5-b88620fe67c2</testCaseGuid>
+</TestCaseEntity>
